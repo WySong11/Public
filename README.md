@@ -15,6 +15,7 @@ Unity 게임 시스템, 재사용 가능한 패키지, 교육용 실습 및 개�
 | Unity 패키지 | Unity-Package-Library | UPM, Git 카탈로그, UI Toolkit Installer | 기술 요약 |
 | 애플리케이션 | TennisDraw | 복식 대진표, 순위, CSV/JSON, Android | 기술 요약 |
 | 네트워크 | LectureNetwork | Firebase Auth, RTDB, Security Rules | 기술 요약 |
+| 게임 개발 | [3DShooting_Multi](docs/3d-shooting-multi.md) | 3D TPS, 캐릭터 전투, Cinemachine, Behavior AI, 차량 및 네트워크 확장 기반 | 기술 요약 |
 | 게임 개발 | [KeyOfSecret_PSY](https://github.com/WySong11/KeyOfSecret_PSY) | 2D 상호작용, 열쇠, 인벤토리 | 공개 원본 |
 | 게임 실습 | Test2006_2D | 2D 충돌, 지면 감지, 투사체, UI | 기술 요약 |
 | 교육 및 실습 | C_Class, Unity-Guide | C# 기초·활용, Unity 교육 자료 | 기술 요약 |
@@ -25,6 +26,7 @@ Unity 게임 시스템, 재사용 가능한 패키지, 교육용 실습 및 개�
 | 자료 | 내용 |
 | --- | --- |
 | [게임 및 애플리케이션](docs/game-and-applications.md) | 게임플레이, 데이터, 인증 및 앱 설계 |
+| [3D TPS 기술 사례](docs/3d-shooting-multi.md) | 캐릭터 아키텍처, 전투, AI, 카메라, 차량 및 네트워크 구현 상태 |
 | [개발 도구와 패키지](docs/tools-and-packages.md) | Harness, TemplateMD, UPM 및 개발 워크플로 |
 | [교육 및 프로젝트 색인](docs/education-and-index.md) | 실습 프로젝트와 공개 원본 링크 |
 | [공개용 코드 예제](samples/README.md) | 원본 실습을 바탕으로 정리한 독립 예제 |
