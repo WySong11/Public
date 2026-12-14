@@ -21,6 +21,14 @@ Unity 6.3 LTS 기반 Android 세로형 테니스 복식 대진표 앱.
 
 Unity 네트워크 및 인증 교육용 프로젝트. Firebase Authentication, Realtime Database 및 Security Rules를 사용하며 Windows Editor/Player와 Android의 인증 방식 차이를 다룹니다. UI 상태와 인증/데이터 접근을 분리하고 역할별 접근 제어를 교육하는 사례입니다. 실제 계정과 운영 환경 정보는 제외합니다.
 
+## 3DShooting_Multi (Private)
+
+Unity 6.3 LTS (6000.3.6f1) 기반 3인칭 슈팅 게임플레이 프로젝트. CharacterCoordinator 기반 컴포넌트 분리, Input System 및 CharacterController 이동, Cinemachine 카메라, Raycast 기반 가상 전투, 애니메이션 연계, Unity Behavior AI, 체력 UI, 차량 탑승 및 컷신 복구를 다룹니다.
+
+네트워크 관련 클래스는 초기 골격으로, 실제 멀티플레이 연결·상태 동기화 완료는 확인되지 않았습니다.
+
+**[상세 기술 문서 및 아키텍처](3d-shooting-multi.md)**
+
 ## KeyOfSecret_PSY (Public)
 
 [원본 저장소](https://github.com/WySong11/KeyOfSecret_PSY) · Unity 2022.3.62f3 / C#
@@ -44,7 +52,7 @@ Unity Hub에서 원본 프로젝트를 열 때 기록된 Editor 버전을 확인
 
 - LectureInventory: 인벤토리 학습용 Unity 프로젝트. Data, Save, Scripts, UI 및 Tests 폴더가 존재합니다.
 - LectureSqlLite: SQLite 관련 실습 프로젝트. Data, Save, Scripts, UI 및 Tests 폴더가 존재합니다.
-- 3DShooting / 3DShooting_Multi: 3D 슈팅 관련 프로젝트.
+- 3DShooting: 3D 슈팅 관련 프로젝트.
 - Test2D / Test2DRpg / Test3D / 3DCharacter: 캐릭터 및 2D/3D 실습.
 
 마지막 그룹은 저장소 이름을 기준으로 분류했으며 모든 구현 및 테스트 상태를 확인한 것은 아닙니다.
